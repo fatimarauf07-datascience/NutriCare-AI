@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Team Members
+## Team Members
 
 | No. | Student Name | ID |
 |---|---|---|
@@ -13,7 +13,7 @@
 | 2 | Iqra Maqbool | 059 |
 | 3 | Tanzeela Nawaz | 039 |
 
-## 2. Project Overview
+## Project Overview
 
 NutriCare AI is an intelligent, AI-powered diet planning agent designed to provide personalized nutritional recommendations according to users' health conditions, medical history, dietary preferences, and lifestyle.
 
@@ -25,7 +25,7 @@ The agent interacts with users through a conversational interface, asks relevant
 
 It will also support Pakistani food options, making its recommendations practical and relevant to local eating habits.
 
-## 3. Problem Statement
+## Problem Statement
 
 Many people follow general diet plans without considering their individual health conditions. However, dietary requirements vary depending on a person's medical history, nutritional needs, allergies, lifestyle, and other health factors.
 
@@ -35,7 +35,7 @@ Existing general diet applications may not provide sufficiently personalized rec
 
 Therefore, there is a need for an intelligent system that can understand users' health information and provide personalized, health-aware nutritional guidance.
 
-## 4. Proposed Solution
+## Proposed Solution
 
 NutriCare AI will provide an intelligent solution through a single AI agent capable of performing multiple nutrition-related tasks.
 
@@ -52,7 +52,7 @@ The agent will:
 - Answer users' nutrition-related questions through an AI chatbot.
 - Recognize high-risk situations and recommend consultation with qualified healthcare professionals.
 
-## 5. Project Objectives
+## Project Objectives
 
 1. Develop an intelligent AI-based diet planning system.
 2. Provide personalized dietary recommendations according to users' health conditions.
@@ -63,9 +63,9 @@ The agent will:
 7. Develop an interactive conversational interface.
 8. Maintain user profiles to support personalized recommendations over time.
 
-## 6. Core Features
+## Core Features
 
-### 6.1 Health Profile Assessment
+### 1 Health Profile Assessment
 The agent collects:
 - Age and gender
 - Height and weight
@@ -75,7 +75,7 @@ The agent collects:
 - Physical activity level
 - Dietary preferences and restrictions
 
-### 6.2 Disease-Based Diet Planning
+### 2 Disease-Based Diet Planning
 Provides health-aware nutritional guidance for conditions such as:
 - Diabetes
 - High blood pressure
@@ -84,7 +84,7 @@ Provides health-aware nutritional guidance for conditions such as:
 - Kidney disease
 - Iron deficiency
 
-### 6.3 Personalized Meal Generation
+### 3 Personalized Meal Generation
 Generates customized meal plans containing:
 - Breakfast
 - Morning snacks
@@ -92,7 +92,7 @@ Generates customized meal plans containing:
 - Evening snacks
 - Dinner
 
-### 6.4 Food Analysis
+### 4 Food Analysis
 Provides nutritional information about food items, including:
 - Calories
 - Protein
@@ -100,10 +100,10 @@ Provides nutritional information about food items, including:
 - Fats
 - Fiber
 
-### 6.5 Food Recommendations and Restrictions
+### 5 Food Recommendations and Restrictions
 Suggests suitable food choices and identifies foods that may be unsuitable based on the user's medical and nutritional requirements.
 
-### 6.6 Pakistani Food Support
+### 6 Pakistani Food Support
 Includes familiar Pakistani meals such as:
 - Roti and chapati
 - Daal
@@ -112,7 +112,7 @@ Includes familiar Pakistani meals such as:
 - Rice
 - Homemade meals
 
-### 6.7 AI Nutrition Chatbot
+### 7 AI Nutrition Chatbot
 Allows users to ask questions about:
 - Healthy food choices
 - Meal alternatives
@@ -120,13 +120,13 @@ Allows users to ask questions about:
 - Food restrictions
 - Healthy eating habits
 
-### 6.8 Diet Plan Modification
+### 8 Diet Plan Modification
 Allows users to update their health information, preferences, and dietary requirements so the agent can revise recommendations.
 
-### 6.9 User Progress Tracking
+### 9 User Progress Tracking
 Supports tracking of weight, food intake, and progress toward user-defined nutrition goals.
 
-## 7. How the AI Agent Works
+## How the AI Agent Works
 
 The system follows these steps:
 
@@ -138,7 +138,7 @@ The system follows these steps:
 6. **Recommendations:** It provides nutritional details and food alternatives.
 7. **Continuous Interaction:** Users can ask questions and update their profiles to receive revised guidance.
 
-## 8. Technology Stack
+## Technology Stack
 
 | Component | Proposed Technology |
 |---|---|
@@ -155,7 +155,7 @@ The system follows these steps:
 
 *The final technology selection may be adjusted during implementation.*
 
-## 9. System Architecture
+## System Architecture
 
 The project will use a single-agent architecture with different functional components.
 
@@ -163,7 +163,7 @@ The project will use a single-agent architecture with different functional compo
 
 The AI agent will coordinate the different functions, including health information analysis, nutrition lookup, meal planning, and diet modification.
 
-## 10. Expected Outcomes
+## Expected Outcomes
 
 At the end of the project, we expect to develop a functional AI-based nutrition assistant that:
 
@@ -175,7 +175,7 @@ At the end of the project, we expect to develop a functional AI-based nutrition 
 - Interacts naturally with users through an AI chatbot.
 - Allows users to update their profiles and receive modified recommendations.
 
-## 11. Development Methodology
+## Development Methodology
 
 The project will be developed in the following phases:
 
@@ -190,7 +190,7 @@ The project will be developed in the following phases:
 | Phase 7 | Testing, validation, and improvements |
 | Phase 8 | Final deployment and documentation |
 
-## 12. Safety and Ethical Considerations
+## Safety and Ethical Considerations
 
 NutriCare AI is intended for educational and nutritional guidance purposes. It will not diagnose diseases, prescribe medications, or replace professional medical advice.
 
@@ -198,7 +198,7 @@ Recommendations for users with complex medical conditions will require additiona
 
 Users' personal and health information will be handled with appropriate privacy and security measures.
 
-## 13. Conclusion
+## Conclusion
 
 NutriCare AI aims to make personalized nutrition guidance more accessible through artificial intelligence. By combining health information assessment, nutrition analysis, and intelligent meal planning, the project will provide users with dietary recommendations suited to their individual needs.
 
